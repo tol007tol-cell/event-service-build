@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Event Service</string>
+    <string name="title_main">Смены и безопасность</string>
+    <string name="btn_start_shift">Начать смену</string>
+    <string name="btn_end_shift">Закончить смену</string>
+    <string name="btn_logout">Выйти</string>
+    <string name="dialog_title">Подтверждение</string>
+    <string name="dialog_message_start">Вы действительно хотите начать смену?</string>
+    <string name="dialog_message_end">Вы действительно хотите закончить смену?</string>
+    <string name="dialog_yes">Да</string>
+    <string name="dialog_no">Отмена</string>
+    <string name="status_active">СМЕНА АКТИВНА</string>
+    <string name="status_idle">Ожидание...</string>
+    <string name="time_worked">Отработано:</string>
+    <string name="safety_check">Проверка безопасности</string>
+</resources>
